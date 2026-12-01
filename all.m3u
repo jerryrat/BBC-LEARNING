@@ -1770,6 +1770,8 @@ https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-non
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p05jl4fk.mp3
 #EXTINF:576 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hvw5fz.jpg" group-title="Learning English from the News",2017-10-03 Spain in crisis after Catalan vote
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p05hygzz.mp3
+#EXTINF:134 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0pqrmb7.jpg" group-title="Learning English Conversations",2026-12-01 Give someone a break
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqrlyc.mp3
 #EXTINF:145 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0ppljk9.jpg" group-title="Learning English Conversations",2026-11-24 A regular fixture
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pplj4v.mp3
 #EXTINF:178 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0pndtqn.jpg" group-title="Learning English Conversations",2026-11-17 The English We Speak: In for a treat
@@ -4300,6 +4302,8 @@ https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-non
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p08dh7bk.mp3
 #EXTINF:378 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqknd.jpg" group-title="Learning English Vocabulary",2018-03-19 6 Minute Vocabulary: Academic Vocabulary
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p061m4hd.mp3
+#EXTINF:566 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg" group-title="Learning English Grammar",2026-12-01 Things you have to do
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqrmw2.mp3
 #EXTINF:538 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg" group-title="Learning English Grammar",2026-11-24 Predicting the future
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppljm7.mp3
 #EXTINF:575 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg" group-title="Learning English Grammar",2026-11-17 Hobbies
