@@ -1,6 +1,8 @@
 #EXTM3U
 #PLAYLIST:BBC英语教学
 #EXTIMG:https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg
+#EXTINF:449 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-02 “你问我答”：如何用英语描述常见的立体几何形体
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqzm8l.mp3
 #EXTINF:161 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-01 “地道英语”：Give yourself a break 别对自己太苛刻
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pqryzf.mp3
 #EXTINF:355 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-11-25 “你问我答”：描述启动电器用 “turn on”、“switch on”、“start up” 还是 “boot up”？
