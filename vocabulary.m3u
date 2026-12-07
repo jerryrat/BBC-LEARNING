@@ -1,6 +1,8 @@
 #EXTM3U
 #PLAYLIST:Learning English Vocabulary
 #EXTIMG:https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqknd.jpg
+#EXTINF:373 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqknd.jpg" group-title="Learning English Vocabulary",2026-12-07 Pronouncing verbs and nouns
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0prwmfr.mp3
 #EXTINF:61 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxy152.jpg" group-title="Learning English Vocabulary",2026-12-02 English in a Minute: Four meanings of 'tip'
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pplr5q.mp3
 #EXTINF:380 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqknd.jpg" group-title="Learning English Vocabulary",2026-11-30 British and American English
