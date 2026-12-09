@@ -966,6 +966,8 @@ https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-non
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0hvvdsy.mp3
 #EXTINF:120 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hsrvhm.jpg" group-title="Learning Easy English",2024-04-24 Introducing Easy English
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0hsrv64.mp3
+#EXTINF:440 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hvw5fz.jpg" group-title="Learning English from the News",2026-12-09 Social media ban for under 16s in UK
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps8wjq.mp3
 #EXTINF:523 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hvw5fz.jpg" group-title="Learning English from the News",2026-12-02 Spain's election explained
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr15xs.mp3
 #EXTINF:529 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hvw5fz.jpg" group-title="Learning English from the News",2026-11-25 Climate talks fail
@@ -5801,7 +5803,7 @@ https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-non
 #EXTINF:115 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkxd.jpg" group-title="Learning English For Work",2024-01-22 Introducing Office English
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0h6fk12.mp3
 #EXTINF:364 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-09 “你问我答”：如何区分 “chatbot” 和 “virtual assistant” 两种人工智能工具
-https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps80lm.mp3
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps8tnz.mp3
 #EXTINF:213 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-08 “地道英语”：Itching to do something 迫不及待想做某事
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ps21x0.mp3
 #EXTINF:449 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-02 “你问我答”：如何用英语描述常见的立体几何形体

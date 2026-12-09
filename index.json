@@ -23,8 +23,8 @@
     "slug": "news",
     "id": "p05hw4bq",
     "name": "Learning English from the News",
-    "count": 405,
-    "newest": "2026-12-02 Spain's election explained",
+    "count": 406,
+    "newest": "2026-12-09 Social media ban for under 16s in UK",
     "m3u8": "https://raw.githubusercontent.com/jerryrat/BBC-LEARNING/playlists/news.m3u8",
     "cdn": "https://cdn.jsdelivr.net/gh/jerryrat/BBC-LEARNING@playlists/news.m3u",
     "rss": "https://podcasts.files.bbci.co.uk/p05hw4bq.rss"
