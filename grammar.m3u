@@ -1,6 +1,8 @@
 #EXTM3U
 #PLAYLIST:Learning English Grammar
 #EXTIMG:https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg
+#EXTINF:497 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg" group-title="Learning English Grammar",2026-12-22 Describing a job
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvfcd5.mp3
 #EXTINF:483 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg" group-title="Learning English Grammar",2026-12-15 Choosing a home
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptb6c7.mp3
 #EXTINF:566 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkgj.jpg" group-title="Learning English Grammar",2026-12-01 Things you have to do
