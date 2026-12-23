@@ -83,8 +83,8 @@
     "slug": "chinese",
     "id": "p02pc9st",
     "name": "BBC英语教学",
-    "count": 9,
-    "newest": "2026-12-22 “地道英语”：That old chestnut 老一套，老掉牙的故事",
+    "count": 10,
+    "newest": "2026-12-23 “你问我答”：如何用英语描述衣服的版型？",
     "m3u8": "https://raw.githubusercontent.com/jerryrat/BBC-LEARNING/playlists/chinese.m3u8",
     "cdn": "https://cdn.jsdelivr.net/gh/jerryrat/BBC-LEARNING@playlists/chinese.m3u",
     "rss": "https://podcasts.files.bbci.co.uk/p02pc9st.rss"
