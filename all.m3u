@@ -1,5 +1,7 @@
 #EXTM3U
 #PLAYLIST:BBC Learning English (all)
+#EXTINF:400 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkd0.jpg" group-title="6 Minute English",2026-12-24 What makes a good gift?
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvfnw7.mp3
 #EXTINF:411 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkd0.jpg" group-title="6 Minute English",2026-12-17 How to enjoy winter
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptq316.mp3
 #EXTINF:400 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0hxqkd0.jpg" group-title="6 Minute English",2026-12-10 The future of Vietnam’s coffee
