@@ -33,8 +33,8 @@
     "slug": "conversations",
     "id": "p02pc9zn",
     "name": "Learning English Conversations",
-    "count": 839,
-    "newest": "2026-12-22 The English we speak: That old chestnut",
+    "count": 840,
+    "newest": "2026-12-29 The English We Speak: Take the L",
     "m3u8": "https://raw.githubusercontent.com/jerryrat/BBC-LEARNING/playlists/conversations.m3u8",
     "cdn": "https://cdn.jsdelivr.net/gh/jerryrat/BBC-LEARNING@playlists/conversations.m3u",
     "rss": "https://podcasts.files.bbci.co.uk/p02pc9zn.rss"
@@ -53,8 +53,8 @@
     "slug": "grammar",
     "id": "p02pc9wq",
     "name": "Learning English Grammar",
-    "count": 339,
-    "newest": "2026-12-22 Describing a job",
+    "count": 340,
+    "newest": "2026-12-29 Asking strangers",
     "m3u8": "https://raw.githubusercontent.com/jerryrat/BBC-LEARNING/playlists/grammar.m3u8",
     "cdn": "https://cdn.jsdelivr.net/gh/jerryrat/BBC-LEARNING@playlists/grammar.m3u",
     "rss": "https://podcasts.files.bbci.co.uk/p02pc9wq.rss"
