@@ -1,6 +1,8 @@
 #EXTM3U
 #PLAYLIST:BBC英语教学
 #EXTIMG:https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg
+#EXTINF:410 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-30 “你问我答”：如何用英语描述色彩的微妙差异
+https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwmvvp.mp3
 #EXTINF:242 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-30 “地道英语”：Take the L 接受失败，认输
 https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwmh82.mp3
 #EXTINF:373 tvg-logo="https://ichef.bbci.co.uk/images/ic/3000x3000/p0m78kwl.jpg" group-title="BBC英语教学",2026-12-23 “你问我答”：如何用英语描述衣服的版型？
